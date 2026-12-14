@@ -1,0 +1,4 @@
+interface:
+  display_name: "TikTok 爆款图文复刻"
+  short_description: "逐张拆解美国市场的 TikTok 爆款轮播，复刻成自有平板套装图文并生成三套变体"
+  default_prompt: "用 $tiktok-photo-remake 按这套参考图文做一套高还原版和三套变体。"
